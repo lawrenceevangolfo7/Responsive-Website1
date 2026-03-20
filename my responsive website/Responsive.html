@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All About Me</title>
+    <style>
+        :root {
+            --card-border: 1px solid #000;
+            --text-color: #111;
+            --bg: #fff;
+            --max-width: 1100px;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: var(--bg);
+            color: var(--text-color);
+            line-height: 1.5;
+        }
+
+        .page {
+            width: min(95%, var(--max-width));
+            margin: 0 auto;
+            padding: 1rem;
+        }
+
+        .title {
+            text-align: center;
+            font-size: clamp(1.6rem, 4vw, 2.5rem);
+            margin: 0.5rem 0 0.8rem;
+        }
+
+        .subtitle {
+            text-align: center;
+            margin: 0;
+            font-weight: 700;
+            font-size: 2rem;
+            letter-spacing: 0.02em;
+        }
+
+        main {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        section {
+            border: 1px solid #ccc;
+            border-radius: 10px;
+            padding: 0.9rem;
+            background: #fefefe;
+        }
+
+        h3 {
+            margin-top: 0;
+        }
+
+        ul {
+            margin: 0.5rem 0 0 1rem;
+            padding: 0;
+        }
+
+        .img-wrap {
+            margin: 0.8rem auto 0;
+            text-align: center;
+        }
+
+        .img-wrap img {
+            width: min(100%, 340px);
+            max-height: 500px;
+            object-fit: cover;
+            border: var(--card-border);
+            border-radius: 8px;
+            display: block;
+            margin: 0 auto;
+        }
+
+        .link-list a {
+            color: #0c4bf2;
+            text-decoration: none;
+            display: inline-block;
+            margin: 0.2rem 0;
+        }
+
+        .link-list a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="page">
+        <p class="title"><strong>Golfo Lawrence Evan B.</strong></p>
+        <p class="subtitle"><strong>BSIT - 601</strong></p>
+
+        <main>
+            <section>
+                <h3>About Me</h3>
+                <p>
+                    Hi! My name is Lawrence Evan B. Golfo, and I’m 21 years old. I currently live in Tanza, Cavite and
+                    study
+                    at STI College Rosario. I consider myself an introvert, but I enjoy spending time doing things that
+                    help me grow and stay active.
+                </p>
+                <div class="img-wrap">
+                    <img src="RigbyTheCat.jpg" alt="Rigby the Cat">
+                </div>
+            </section>
+
+            <section>
+                <h3>Hobbies & Interests</h3>
+                <p>In my free time, I like to:</p>
+                <ul>
+                    <li>Work out and stay fit</li>
+                    <li>Play video games</li>
+                    <li>Do stretching exercises</li>
+                    <li>Go for walks</li>
+                </ul>
+                <div class="img-wrap">
+                    <img src="Shorekeeper piano scenery.png" alt="Shorekeeper Piano Scenery">
+                </div>
+            </section>
+
+            <section>
+                <h3>Favorites</h3>
+                <ul>
+                    <li>Food: Sashimi, Kare-Kare, Sushi, Onigiri, Braciole</li>
+                    <li>Music: Leonora, Multo, Dance With Me, Kanelang Mata, Nahuhulog, ILSYB</li>
+                    <li>Movies: The Conjuring, Insidious</li>
+                    <li>Games: Wuthering Waves, Call of Duty, Need For Speed</li>
+                    <li>Color: Blue</li>
+                </ul>
+                <div class="img-wrap">
+                    <img src="Sashimi.png" alt="Sashimi">
+                </div>
+            </section>
+
+            <section>
+                <h3>Goals & Dreams</h3>
+                <p>I’m always looking to improve myself and try new things. Some goals are:</p>
+                <ul>
+                    <li>Learn to play piano</li>
+                    <li>Learn to swim</li>
+                    <li>Compete in bodybuilding someday</li>
+                </ul>
+                <table class="img-wrap">
+                    <tr>
+                        <td><img src="Cbum.jpeg" alt="Cbum" style="height: 400px;"></td>
+                    </tr>
+                </table>
+            </section>
+
+            <section>
+                <h3>Socials</h3>
+                <div class="link-list">
+                    <a href="https://www.facebook.com/lawrenceevan.golfo" target="_blank">Facebook</a><br>
+                    <a href="https://www.instagram.com/lawrenceevangolfo/" target="_blank">Instagram</a>
+                </div>
+            </section>
+            <section>
+                <h3>Rigby</h3>
+                <table class="img-wrap">
+                <tr>
+                    <td><img src="Funny Face Cat GIF.gif" alt="Funny Face Cat GIF" style="height: 1000px;width: 100%;"></td>
+                </tr>
+                </table>
+            </section>
+        </main>
+    </div>
+</body>
+
+</html>
